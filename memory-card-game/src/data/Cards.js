@@ -1,6 +1,3 @@
-
-
-
 const initialCards = [
   { id: 1, value: "🍎", matched: false },
   { id: 2, value: "🍎", matched: false },
